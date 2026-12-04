@@ -7,7 +7,7 @@ cask "smartdiskcleaner" do
     desc "Safe and transparent developer disk cleaner for macOS" 
     homepage "https://github.com/pgsamila/SmartDiskCleaner"
     
-    depends_on macos: "&gt;= :sonoma"
+    depends_on macos: ">= :sonoma"
     
     app "SmartDiskCleaner.app"
     
