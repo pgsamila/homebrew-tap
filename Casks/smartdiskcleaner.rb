@@ -5,13 +5,16 @@ cask "smartdiskcleaner" do
     url "https://github.com/pgsamila/SmartDiskCleaner/releases/download/v#{version}/SmartDiskCleaner-#{version}.dmg" 
     name "SmartDiskCleaner" 
     desc "Safe and transparent developer disk cleaner for macOS" 
-    homepage "https://github.com/pgsamila/SmartDiskCleaner"
+    homepage "https://github.com/pgsamila/SmartDiskCleaner" 
     
-    depends_on macos: ">= :sonoma"
+    depends_on macos: ">= :sonoma" 
+    app "SmartDiskCleaner.app" 
     
-    app "SmartDiskCleaner.app"
+    postflight do system_command "/usr/bin/xattr", 
+        args: ["-cr", "#{appdir}/SmartDiskCleaner.app"] 
+    end 
     
-    zap trash: [
-        "~/Library/Preferences/com.pocketkit.SmartDiskCleaner.plist",
-    ] 
+    zap trash: [ 
+        "~/Library/Preferences/com.pocketkit.SmartDiskCleaner.plist", 
+    ]
 end
