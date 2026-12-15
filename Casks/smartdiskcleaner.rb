@@ -1,6 +1,6 @@
 cask "smartdiskcleaner" do
-    version "1.0.0"
-    sha256 "79157371faf533153a485073db163ff9c072e526bb962a16fb0f37aac27abfda"
+    version "1.1.0"
+    sha256 "6858f3a6422015d0bb1715ed33bb73426079fbb791efc919f2badf411a138df5"
     
     url "https://github.com/pgsamila/SmartDiskCleaner/releases/download/v#{version}/SmartDiskCleaner-#{version}.dmg" 
     name "SmartDiskCleaner" 
